@@ -1,0 +1,9 @@
+[
+ {"query": "ride an e scooter codes", "type": "兑换码", "evidence": "推断", "priority": 1},
+ {"query": "ride an e scooter roblox", "type": "导航", "evidence": "Roblox 官方页", "priority": 1},
+ {"query": "ride an e scooter scooters", "type": "查表", "evidence": "Roblox 商店商品列表", "priority": 2},
+ {"query": "ride an e scooter money", "type": "操作", "evidence": "官方说明：Earn money from riding, wheelies and tricks", "priority": 2},
+ {"query": "ride an e scooter tuning", "type": "操作", "evidence": "官方说明：Tune and customise your scooter", "priority": 3},
+ {"query": "ride an e scooter police", "type": "操作", "evidence": "官方说明：Escape the police", "priority": 3},
+ {"query": "ride an e scooter update", "type": "状态", "evidence": "Roblox 官方事件 UPDATE 3 / CHRISTMAS UPDATE", "priority": 3}
+]

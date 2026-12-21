@@ -1,0 +1,147 @@
+[
+ {
+  "url": "/",
+  "type": "home",
+  "query": [
+   "ride an e scooter",
+   "ride an e scooter wiki",
+   "ride an e scooter roblox"
+  ]
+ },
+ {
+  "url": "/codes/",
+  "type": "codes",
+  "section": "start",
+  "nav": "Codes",
+  "query": [
+   "ride an e scooter codes"
+  ]
+ },
+ {
+  "url": "/beginner-guide/",
+  "type": "guide",
+  "section": "start",
+  "nav": "Beginner Guide",
+  "query": [
+   "ride an e scooter how to play"
+  ]
+ },
+ {
+  "url": "/updates/",
+  "type": "updates",
+  "section": "start",
+  "nav": "Updates",
+  "query": [
+   "ride an e scooter update"
+  ]
+ },
+ {
+  "url": "/links/",
+  "type": "links",
+  "section": "start",
+  "nav": "Official Links",
+  "query": [
+   "ride an e scooter roblox link"
+  ]
+ },
+ {
+  "url": "/scooters/",
+  "type": "hub",
+  "section": "rides",
+  "nav": "Scooters & Bikes",
+  "query": [
+   "ride an e scooter scooters"
+  ]
+ },
+ {
+  "url": "/tuning-and-customization/",
+  "type": "guide",
+  "section": "rides",
+  "nav": "Tuning & Customization",
+  "query": [
+   "ride an e scooter tuning"
+  ]
+ },
+ {
+  "url": "/packs-and-crates/",
+  "type": "guide",
+  "section": "rides",
+  "nav": "Packs & Crates",
+  "query": [
+   "ride an e scooter packs"
+  ]
+ },
+ {
+  "url": "/wheelies-and-tricks/",
+  "type": "guide",
+  "section": "play",
+  "nav": "Wheelies & Tricks",
+  "query": [
+   "ride an e scooter tricks"
+  ]
+ },
+ {
+  "url": "/police-chase/",
+  "type": "guide",
+  "section": "play",
+  "nav": "Police Chase",
+  "query": [
+   "ride an e scooter police"
+  ]
+ },
+ {
+  "url": "/money-guide/",
+  "type": "guide",
+  "section": "play",
+  "nav": "Money Guide",
+  "query": [
+   "ride an e scooter money"
+  ]
+ },
+ {
+  "url": "/gangs/",
+  "type": "guide",
+  "section": "play",
+  "nav": "Gangs",
+  "query": [
+   "ride an e scooter gang"
+  ]
+ },
+ {
+  "url": "/game-passes/",
+  "type": "hub",
+  "section": "shop",
+  "nav": "Game Passes",
+  "query": [
+   "ride an e scooter game passes"
+  ]
+ },
+ {
+  "url": "/robux-shop/",
+  "type": "hub",
+  "section": "shop",
+  "nav": "Robux Shop",
+  "query": [
+   "ride an e scooter robux"
+  ]
+ },
+ {
+  "url": "/faq/",
+  "type": "guide",
+  "section": "shop",
+  "nav": "FAQ",
+  "query": [
+   "ride an e scooter faq"
+  ]
+ },
+ {
+  "url": "/privacy/",
+  "type": "legal",
+  "nav": "Privacy"
+ },
+ {
+  "url": "/terms/",
+  "type": "legal",
+  "nav": "Terms"
+ }
+]

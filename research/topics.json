@@ -1,0 +1,16 @@
+[
+ {"category": "Codes", "topic": "Codes status", "url": "/codes/"},
+ {"category": "Beginner", "topic": "How to play", "url": "/beginner-guide/"},
+ {"category": "Updates", "topic": "Update events", "url": "/updates/"},
+ {"category": "Vehicles", "topic": "Scooters and bikes", "url": "/scooters/"},
+ {"category": "Tuning", "topic": "Tuning and customization", "url": "/tuning-and-customization/"},
+ {"category": "Packs", "topic": "Packs and crates", "url": "/packs-and-crates/"},
+ {"category": "Tricks", "topic": "Wheelies and tricks", "url": "/wheelies-and-tricks/"},
+ {"category": "Police", "topic": "Police chase", "url": "/police-chase/"},
+ {"category": "Money", "topic": "Money", "url": "/money-guide/"},
+ {"category": "Gangs", "topic": "Gangs", "url": "/gangs/"},
+ {"category": "Passes", "topic": "Game passes", "url": "/game-passes/"},
+ {"category": "Shop", "topic": "Robux shop", "url": "/robux-shop/"},
+ {"category": "FAQ", "topic": "FAQ", "url": "/faq/"},
+ {"category": "Badges", "topic": "Badges", "reason": "游戏没有公开徽章（接口返回空）"}
+]

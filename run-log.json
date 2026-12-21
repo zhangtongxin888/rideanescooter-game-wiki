@@ -1,0 +1,21 @@
+{
+ "game": "Ride an E Scooter",
+ "platform": "Roblox",
+ "flow": "game-wiki-site-builder",
+ "toolkit_version": "0.2.0",
+ "runner": "上站 (Grok Bot executor)",
+ "model": "",
+ "cost_usd": null,
+ "form": "D 攻略中心",
+ "stages": [],
+ "pages_total": 17,
+ "pages_by_type": {},
+ "entities_total": 69,
+ "facts_audited": 0,
+ "facts_matched": 0,
+ "gaps": [
+  "no codes published",
+  "no badges"
+ ],
+ "launched_at": null
+}

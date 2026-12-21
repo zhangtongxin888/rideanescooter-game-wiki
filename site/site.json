@@ -1,0 +1,109 @@
+{
+ "name": "Ride an E Scooter Wiki",
+ "game": "Ride an E Scooter",
+ "platform": "Roblox",
+ "base_url": "https://rideanescooter-game.wiki",
+ "lang": "en",
+ "updated": "2026-12-20",
+ "tagline": "Independent Roblox guide to Ride an E-Scooter by Trashmatic: scooters and bikes, tuning, wraps and trails, wheelies and tricks, police chases, gangs, money, game passes and code status.",
+ "theme": {
+  "preset": "frost",
+  "colors": {
+   "accent": "#1a70b2",
+   "accent_ink": "#ffffff",
+   "accent2": "#bc61c3",
+   "link": "#14568a"
+  },
+  "fonts": {}
+ },
+ "logo": "assets/roblox/icon.png",
+ "hero": {
+  "image": "assets/roblox/thumb-2.png",
+  "image_alt": "Ride an E-Scooter Roblox artwork showing riders doing tricks on electric scooters",
+  "layout": "overlay",
+  "quote": "Ride electric scooters, pull wheelies, land tricks, earn cash, tune and customise your ride, and escape the police in Trashmatic's Roblox vehicle sim.",
+  "badges": [
+   {
+    "label": "Developer",
+    "value": "Trashmatic"
+   },
+   {
+    "label": "Visits",
+    "value": "5.99M+"
+   },
+   {
+    "label": "Servers",
+    "value": "Up to 10 players"
+   },
+   {
+    "auto": "updated"
+   }
+  ],
+  "buttons": [
+   {
+    "label": "Codes Status",
+    "url": "/codes/"
+   },
+   {
+    "label": "Scooters & Bikes",
+    "url": "/scooters/"
+   },
+   {
+    "label": "Beginner Guide",
+    "url": "/beginner-guide/"
+   },
+   {
+    "label": "Money Guide",
+    "url": "/money-guide/"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "start",
+   "label": "Getting Started",
+   "blurb": "Code status, a first-session beginner guide, the update timeline and official links.",
+   "image": "assets/roblox/thumb-1.png"
+  },
+  {
+   "id": "rides",
+   "label": "Scooters, Tuning & Packs",
+   "blurb": "Every scooter and bike sold in the Roblox store, tuning stages, wraps, trails, neons, packs and crates.",
+   "image": "assets/roblox/thumb-2.png"
+  },
+  {
+   "id": "play",
+   "label": "Tricks, Police, Money & Gangs",
+   "blurb": "Wheelies and trick scores, escaping police chases, earning cash, and riding in a gang.",
+   "image": "assets/roblox/thumb-4.png"
+  },
+  {
+   "id": "shop",
+   "label": "Passes, Shop & FAQ",
+   "blurb": "Game passes, the full Robux shop list and answers to common questions.",
+   "image": "assets/roblox/thumb-5.png"
+  }
+ ],
+ "home": {
+  "popular": [
+   "/codes/",
+   "/scooters/",
+   "/beginner-guide/",
+   "/money-guide/",
+   "/tuning-and-customization/",
+   "/wheelies-and-tricks/",
+   "/police-chase/",
+   "/game-passes/",
+   "/gangs/",
+   "/packs-and-crates/"
+  ]
+ },
+ "autolink": {
+  "enabled": true,
+  "max": 8,
+  "exclude": [
+   "Roblox",
+   "Trashmatic"
+  ]
+ }
+}

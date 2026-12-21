@@ -1,0 +1,889 @@
+{
+ "kind": "products",
+ "label": "Store items",
+ "checked": "2026-12-20",
+ "columns": [
+  {
+   "key": "category",
+   "label": "Type"
+  },
+  {
+   "key": "price",
+   "label": "Robux"
+  },
+  {
+   "key": "description",
+   "label": "What you get"
+  }
+ ],
+ "items": [
+  {
+   "id": "create-a-gang",
+   "name": "Create a Gang",
+   "category": "Other",
+   "price": 49,
+   "description": "Start your own gang: up to 10 riders, climb the season leaderboard together.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "75-000-cash",
+   "name": "$75,000 Cash",
+   "category": "Cash",
+   "price": 59,
+   "description": "Get $75,000 cash instantly.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "250-000-cash",
+   "name": "$250,000 Cash",
+   "category": "Cash",
+   "price": 159,
+   "description": "Get $250,000 cash instantly.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "540-000-cash",
+   "name": "$540,000 Cash",
+   "category": "Cash",
+   "price": 319,
+   "description": "Get $540,000 cash instantly.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "1-100-000-cash",
+   "name": "$1,100,000 Cash",
+   "category": "Cash",
+   "price": 639,
+   "description": "Get $1,100,000 cash instantly.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "2-100-000-cash",
+   "name": "$2,100,000 Cash",
+   "category": "Cash",
+   "price": 1199,
+   "description": "Get $2,100,000 cash instantly.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "3-100-000-cash",
+   "name": "$3,100,000 Cash",
+   "category": "Cash",
+   "price": 1699,
+   "description": "Get $3,100,000 cash instantly.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "inferno-scooter",
+   "name": "Inferno Scooter",
+   "category": "Vehicle",
+   "price": 1699,
+   "description": "The Inferno scooter: demon head, swinging chains and a burning gothic name.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "crawler-4x4-scooter",
+   "name": "Crawler 4x4 Scooter",
+   "category": "Vehicle",
+   "price": 799,
+   "description": "The Crawler 4x4: four fat off-road tyres and a tube cage. Built to go anywhere.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "2x-cash-boost-30-min",
+   "name": "2x Cash Boost (30 min)",
+   "category": "Cash",
+   "price": "Not sold directly",
+   "description": "Double cash for 30 minutes of play.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "2x-cash-boost-2-hours",
+   "name": "2x Cash Boost (2 hours)",
+   "category": "Cash",
+   "price": "Not sold directly",
+   "description": "Double cash for 2 hours of play.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "2x-xp-boost-30-min",
+   "name": "2x XP Boost (30 min)",
+   "category": "Other",
+   "price": "Not sold directly",
+   "description": "Double XP for 30 minutes of play.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "2x-xp-boost-2-hours",
+   "name": "2x XP Boost (2 hours)",
+   "category": "Other",
+   "price": "Not sold directly",
+   "description": "Double XP for 2 hours of play.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "aero-pack",
+   "name": "Aero Pack",
+   "category": "Pack",
+   "price": "Not sold directly",
+   "description": "GS6 Aero scooter + $200,000 cash + a Turbo crate. One per player.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "daily-claim-the-whole-week",
+   "name": "Daily: Claim the Whole Week",
+   "category": "Other",
+   "price": 799,
+   "description": "Get every daily reward left this week right now: cash and crates, up to day 7.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "cash-rain",
+   "name": "Cash Rain",
+   "category": "Cash",
+   "price": 49,
+   "description": "Make it rain: cash stacks fall from the sky around every player of the server. Ride over them to grab $500 each, $750 for a golden one.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "holo-wrap",
+   "name": "Holo Wrap",
+   "category": "Cosmetic",
+   "price": 99,
+   "description": "Mythic animated wrap for every scooter.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "galaxy-wrap",
+   "name": "Galaxy Wrap",
+   "category": "Cosmetic",
+   "price": 99,
+   "description": "Mythic animated wrap for every scooter.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "black-ice-wrap",
+   "name": "Black Ice Wrap",
+   "category": "Cosmetic",
+   "price": 99,
+   "description": "Mythic animated wrap for every scooter.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "emerald-energy-wrap",
+   "name": "Emerald Energy Wrap",
+   "category": "Cosmetic",
+   "price": 99,
+   "description": "Mythic animated wrap for every scooter.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "blue-fire-trail",
+   "name": "Blue Fire Trail",
+   "category": "Cosmetic",
+   "price": 35,
+   "description": "Mythic drift trail: blue flames on the road.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "katana-charm",
+   "name": "Katana Charm",
+   "category": "Cosmetic",
+   "price": "Not sold directly",
+   "description": "Legendary handlebar charm.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "grim-reaper-charm",
+   "name": "Grim Reaper Charm",
+   "category": "Cosmetic",
+   "price": "Not sold directly",
+   "description": "Legendary handlebar charm.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "black-marble-wrap",
+   "name": "Black Marble Wrap",
+   "category": "Cosmetic",
+   "price": 49,
+   "description": "Black Marble wrap for your scooter: polished black stone with white veins. Yours forever.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "flex-pack",
+   "name": "Flex Pack",
+   "category": "Pack",
+   "price": 29,
+   "description": "$30,000 + 2 exclusive wraps: Symbiote and Hypno. One per player.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "g3-mini-scooter",
+   "name": "G3 Mini Scooter",
+   "category": "Vehicle",
+   "price": 79,
+   "description": "The G3 Mini scooter, yours forever.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "g4-scooter",
+   "name": "G4 Scooter",
+   "category": "Vehicle",
+   "price": 249,
+   "description": "The G4 scooter, yours forever.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "g4-mini-scooter",
+   "name": "G4 Mini Scooter",
+   "category": "Vehicle",
+   "price": 149,
+   "description": "The G4 Mini scooter, yours forever.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "gs5-ultra-scooter",
+   "name": "GS5 Ultra Scooter",
+   "category": "Vehicle",
+   "price": 349,
+   "description": "The GS5 Ultra scooter, yours forever.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "gs6-aero-scooter",
+   "name": "GS6 Aero Scooter",
+   "category": "Vehicle",
+   "price": 549,
+   "description": "The GS6 Aero scooter, yours forever.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "gs7-raptor-scooter",
+   "name": "GS7 Raptor Scooter",
+   "category": "Vehicle",
+   "price": 899,
+   "description": "The GS7 Raptor scooter, yours forever.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "fire-trail",
+   "name": "Fire Trail",
+   "category": "Cosmetic",
+   "price": 35,
+   "description": "Real flames out of your rear tyre: every drift and burnout leaves fire behind your scooter. Everyone sees it.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "frozen-road-trail",
+   "name": "Frozen Road Trail",
+   "category": "Cosmetic",
+   "price": 35,
+   "description": "Your rear tyre freezes the road: every drift leaves a trail of ice behind your scooter. Everyone sees it.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "elite-pack",
+   "name": "Elite Pack",
+   "category": "Pack",
+   "price": 199,
+   "description": "Ryzo bike (or its cash price if you own it) + Phoenix exclusive helmet + Facets exclusive wrap + $150,000. One per player.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "deep-sea-wrap",
+   "name": "Deep Sea Wrap",
+   "category": "Cosmetic",
+   "price": 49,
+   "description": "Animated Deep Sea wrap for your ride.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "black-gold-wrap",
+   "name": "Black & Gold Wrap",
+   "category": "Cosmetic",
+   "price": 99,
+   "description": "Animated Black & Gold wrap for your ride.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "digital-rain-wrap",
+   "name": "Digital Rain Wrap",
+   "category": "Cosmetic",
+   "price": 99,
+   "description": "Animated Digital Rain wrap for your ride.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "circuit-wrap",
+   "name": "Circuit Wrap",
+   "category": "Cosmetic",
+   "price": 99,
+   "description": "Animated Circuit wrap for your ride.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "christmas-pack",
+   "name": "Christmas Pack",
+   "category": "Pack",
+   "price": 399,
+   "description": "Christmas exclusive: the Frosta electric bike, the animated Christmas Snow wrap, $150,000 cash and 15 minutes of 2x Cash. Until 31/12.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "gr5-2077-scooter",
+   "name": "GR5 2077 Scooter",
+   "category": "Vehicle",
+   "price": 1499,
+   "description": "The GR5 2077 scooter, yours forever.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "cityo-bike",
+   "name": "Cityo Bike",
+   "category": "Vehicle",
+   "price": 399,
+   "description": "Unlocks the Cityo, a seated electric city cruiser, right away in the Dealer.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "gold-pack",
+   "name": "Gold Pack",
+   "category": "Pack",
+   "price": "Not sold directly",
+   "description": "24K Gold animated wrap (goes on all your rides), Gold Shark helmet, $250,000 and 2x Cash for 15 min. No vehicle included.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "instant-escape",
+   "name": "Instant Escape",
+   "category": "Other",
+   "price": 19,
+   "description": "Lose the police right now: the chase ends at once (the bounty is not paid).",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "gang-card-inferno",
+   "name": "Gang Card: Inferno",
+   "category": "Gang card",
+   "price": 49,
+   "description": "Animated gang card: flames and embers. Your gang keeps it for good.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "gang-card-galaxy",
+   "name": "Gang Card: Galaxy",
+   "category": "Gang card",
+   "price": 49,
+   "description": "Animated gang card: stars, nebulas and a comet. Your gang keeps it for good.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "gang-card-hologram",
+   "name": "Gang Card: Hologram",
+   "category": "Gang card",
+   "price": 49,
+   "description": "Animated gang card: a sliding holographic rainbow. Your gang keeps it for good.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "gang-card-thunder",
+   "name": "Gang Card: Thunder",
+   "category": "Gang card",
+   "price": 49,
+   "description": "Animated gang card: storm, rain and lightning. Your gang keeps it for good.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "gang-card-miami-nights",
+   "name": "Gang Card: Miami Nights",
+   "category": "Gang card",
+   "price": 49,
+   "description": "Animated gang card: retro sunset and a neon grid. Your gang keeps it for good.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "frost-pack",
+   "name": "Frost Pack",
+   "category": "Pack",
+   "price": 999,
+   "description": "Limited numbered edition (500 only): the GR5 2077 Frost with your number on its plates, $300,000 Cash and a 30 min 2x Cash boost.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "gang-card-nuke",
+   "name": "Gang Card: Nuke",
+   "category": "Gang card",
+   "price": 49,
+   "description": "Animated card for your gang, kept forever.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "gang-card-reaper",
+   "name": "Gang Card: Reaper",
+   "category": "Gang card",
+   "price": 49,
+   "description": "Animated card for your gang, kept forever.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "gang-card-dark-matter",
+   "name": "Gang Card: Dark Matter",
+   "category": "Gang card",
+   "price": 49,
+   "description": "Animated card for your gang, kept forever.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "gang-card-glitch",
+   "name": "Gang Card: Glitch",
+   "category": "Gang card",
+   "price": 49,
+   "description": "Animated card for your gang, kept forever.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "gang-card-blood-moon",
+   "name": "Gang Card: Blood Moon",
+   "category": "Gang card",
+   "price": 49,
+   "description": "Animated card for your gang, kept forever.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "gang-card-gold-rush",
+   "name": "Gang Card: Gold Rush",
+   "category": "Gang card",
+   "price": 49,
+   "description": "Animated card for your gang, kept forever.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "gs7-raptor-special-offer",
+   "name": "GS7 Raptor (Special Offer)",
+   "category": "Other",
+   "price": 599,
+   "description": "The GS7 Raptor scooter, yours forever: special offer after the Free Turbo event.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "double-it-welcome-back",
+   "name": "Double It (Welcome Back)",
+   "category": "Other",
+   "price": 40,
+   "description": "Double the cash your scooters earned while you were away.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "elite-crate",
+   "name": "Elite Crate",
+   "category": "Other",
+   "price": 51,
+   "description": "Open one Elite Crate: cash or a cosmetic. Odds shown in the game.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "10-000-cash",
+   "name": "$10,000 Cash",
+   "category": "Cash",
+   "price": 9,
+   "description": "$10,000 in-game cash.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "30-000-cash",
+   "name": "$30,000 Cash",
+   "category": "Cash",
+   "price": 25,
+   "description": "$30,000 in-game cash.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "battery-speed-hack-1-roll",
+   "name": "Battery Speed Hack: 1 Roll",
+   "category": "Other",
+   "price": 24,
+   "description": "One random roll of 18 Battery Speed Hacks for your vehicle in Tuning. Every chance is shown in game. Your best one is always kept.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "battery-speed-hack-3-rolls",
+   "name": "Battery Speed Hack: 3 Rolls",
+   "category": "Other",
+   "price": 59,
+   "description": "Three separate random rolls of 18 Battery Speed Hacks for your vehicle in Tuning. Every chance is shown in game. Your best one is always kept.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/139937308216582/Ride-an-E-Scooter",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  }
+ ]
+}

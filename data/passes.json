@@ -1,0 +1,115 @@
+{
+ "kind": "passes",
+ "label": "Game passes",
+ "checked": "2026-12-20",
+ "columns": [
+  {
+   "key": "price",
+   "label": "Robux"
+  },
+  {
+   "key": "description",
+   "label": "What it does"
+  }
+ ],
+ "items": [
+  {
+   "id": "vip",
+   "name": "VIP",
+   "price": 99,
+   "for_sale": true,
+   "description": "VIP tag, gold name, 24K Gold wrap and 3x cash on Welcome back.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/game-pass/2114099227",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "stage-6-tuning",
+   "name": "Stage 6 Tuning",
+   "price": 249,
+   "for_sale": true,
+   "description": "Unlock Stage 6 tuning for every scooter.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/game-pass/2074796978",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "neons",
+   "name": "Neons",
+   "price": 39,
+   "for_sale": true,
+   "description": "Neon lights under your scooter! Pick any colour or an animated multicolour style (Rainbow, Police, Fire, Ocean...) in Tuning. Everyone sees it.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/game-pass/2079752472",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "2x-cash",
+   "name": "2x Cash",
+   "price": 199,
+   "for_sale": true,
+   "description": "Earn double cash, forever.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/game-pass/2075109011",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "boombox",
+   "name": "Boombox",
+   "price": 49,
+   "for_sale": true,
+   "description": "A boombox on your back: play any song for everyone around you.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/game-pass/2074994969",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "2x-xp",
+   "name": "2x XP",
+   "price": 149,
+   "for_sale": true,
+   "description": "Level up twice as fast, forever.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/game-pass/2075846983",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "vip-legacy",
+   "name": "VIP (older version, off sale)",
+   "price": "Off sale",
+   "for_sale": false,
+   "description": "2x Cash forever + VIP tag over your name and in chat.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/game-pass/2075924935",
+     "seen": "2026-12-20",
+     "status": "已确认"
+    }
+   ]
+  }
+ ]
+}
